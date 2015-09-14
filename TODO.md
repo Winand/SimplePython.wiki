@@ -2,4 +2,4 @@
 * + Auto-reload macro tree
 * > Check GenericThread class, rewrite it as an application level thread manager
 * Add decorator to functions in context module which would allow to pass Range like Range.Value
-* Change tray icon while macro is running
+* Convert structure tree to QTreeWidget with icons
