@@ -4,3 +4,4 @@
 * + Convert structure tree to QTreeWidget with icons
 * Singleton
 * Excel doesn't terminate on close if it have started SimplePython
+* ? Embedded macros
