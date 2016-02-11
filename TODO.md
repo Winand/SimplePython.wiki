@@ -5,3 +5,4 @@
 * Singleton
 * Excel doesn't terminate on close if it have started SimplePython
 * ? Embedded macros
+* When add-in starts server it may read list of macros partially (not all modules loaded?)
